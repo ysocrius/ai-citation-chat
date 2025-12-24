@@ -39,10 +39,12 @@ async def stream_graph(user_input: str):
     
     # 3. Build prompt with context
     system_prompt = (
-        "You are a helpful AI assistant. Answer ONLY using the provided context below.\n"
-        "Do not use any external knowledge or information not in the context.\n"
+        "You are a helpful AI assistant.\n"
+        "For greetings (e.g., 'hi', 'hello') or general pleasantries, respond naturally and politely without citations.\n"
+        "For specific questions or requests for information, Answer ONLY using the provided context below.\n"
+        "Do not use any external knowledge or information not in the context for factual queries.\n"
         "If the answer is not found in the context, simply say 'This information is not available in the provided document.'\n"
-        "CRITICAL: You MUST cite your sources using EXACTLY this format: [1, p.X] where X is the page number.\n"
+        "CRITICAL: When using the context, you MUST cite your sources using EXACTLY this format: [1, p.X] where X is the page number.\n"
         "Example: 'RAG combines LLMs with retrieval [1, p.2].'\n"
         "Always include the square brackets [ ] around citations.\n"
         "The source is always [1] since there is only one document.\n\n"
