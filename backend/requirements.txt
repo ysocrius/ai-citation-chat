@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+reportlab
+pypdf2
+openai
+python-dotenv
+langchain
+langgraph
+langchain-openai
